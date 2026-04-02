@@ -18,7 +18,7 @@
 
 ```bash
 git clone https://github.com/Hikar1i/efi-boot-switch.git
-cd switch-system/src
+cd efi-boot-switch/src
 bash install.sh
 ```
 
