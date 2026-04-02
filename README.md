@@ -17,7 +17,7 @@
 ## 快速安装
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/switch-system.git
+git clone https://github.com/Hikar1i/efi-boot-switch.git
 cd switch-system/src
 bash install.sh
 ```
